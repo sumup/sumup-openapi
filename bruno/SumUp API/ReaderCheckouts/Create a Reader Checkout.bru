@@ -481,15 +481,6 @@ example {
               }
             }
           },
-          "PaymentMethodNotAllowed": {
-            "description": "Error returned when the requested payment method is not supported for the merchant (e.g. pix for non-BR merchants).",
-            "value": {
-              "errors": {
-                "detail": "Payment method not allowed for this merchant.",
-                "type": "PAYMENT_METHOD_NOT_ALLOWED"
-              }
-            }
-          },
           "ReaderBusy": {
             "description": "Error returned when a checkout was requested in the last 60 seconds.",
             "value": {
@@ -508,53 +499,6 @@ example {
               }
             }
           }
-        }
-      '''
-    }
-  }
-}
-
-example {
-  name: PaymentMethodNotAllowed
-  
-  request: {
-    url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/checkout
-    method: POST
-    mode: json
-    params:path: {
-      merchant_code: MC0X0ABC
-      reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
-    }
-  
-    body:json: {
-      {
-        "return_url": "https://example.com/sumup/webhook",
-        "total_amount": {
-          "currency": "EUR",
-          "value": 1500
-        }
-      }
-    }
-  }
-  
-  response: {
-    headers: {
-      Content-Type: application/problem+json
-    }
-  
-    status: {
-      code: 422
-      text: Unprocessable Entity
-    }
-  
-    body: {
-      type: json
-      content: '''
-        {
-          "detail": "Payment method not allowed for this merchant.",
-          "status": 422,
-          "title": "Payment Method Not Allowed",
-          "type": "https://developer.sumup.com/problem/payment-method-not-allowed"
         }
       '''
     }

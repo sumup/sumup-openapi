@@ -9,7 +9,7 @@ meta {
 
 post {
   url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
-  body: json
+  body: none
   auth: inherit
 }
 
@@ -43,13 +43,42 @@ docs {
 }
 
 example {
+  name: 202 Response
+  description: The Terminate action was successfully dispatched for the given reader.
+  
+  request: {
+    url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
+    method: POST
+    mode: none
+    params:path: {
+      merchant_code: MC0X0ABC
+      reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
+    }
+  }
+  
+  response: {
+    status: {
+      code: 202
+      text: Accepted
+    }
+  
+    body: {
+      type: text
+      content: '''
+  
+      '''
+    }
+  }
+}
+
+example {
   name: 400 Response
   description: Response when given params (or one of them) are invalid
   
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -87,7 +116,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -125,7 +154,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -163,7 +192,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -201,7 +230,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -238,7 +267,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -276,7 +305,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
@@ -319,7 +348,7 @@ example {
   request: {
     url: {{baseUrl}}/v0.1/merchants/:merchant_code/readers/:reader_id/terminate
     method: POST
-    mode: json
+    mode: none
     params:path: {
       merchant_code: MC0X0ABC
       reader_id: rdr_3MSAFM23CK82VSTT4BN6RWSQ65
