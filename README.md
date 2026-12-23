@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/sumup/sumup-openapi/refs/heads/main/SumUpAPICo
 
 You can also fork the collection in [SumUp's public Postman workspace](https://www.postman.com/sumupengineering/workspace/sumup-developers).
 
-In the collection's **Authorization** tab, select **Bearer Token** and enter your [SumUp API key](https://developer.sumup.com/developer-resources/authorization/api-keys/).
+In the collection's **Authorization** tab, select **Bearer Token** and enter your [SumUp API key](https://developer.sumup.com/resources/authorization/api-keys/).
 
 ### Bruno
 
@@ -39,7 +39,7 @@ Import the collection directly in Bruno using its [GitHub integration](https://d
 2. Search for `sumup/sumup-openapi`, select the repository, and click **Clone**.
 3. Select the **SumUp API** collection in the `bruno` directory and click **Open**.
 4. Select the **Production server** environment to set the API base URL.
-5. In the collection settings, select **Bearer Token** authentication and enter your [SumUp API key](https://developer.sumup.com/developer-resources/authorization/api-keys/).
+5. In the collection settings, select **Bearer Token** authentication and enter your [SumUp API key](https://developer.sumup.com/resources/authorization/api-keys/).
 
 Pull updates with Git to get the latest collection. Keep your API key in a local secret variable and reference it from the authentication settings. Keep custom requests in a separate collection so you can update this one without losing your changes.
 
